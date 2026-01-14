@@ -10,4 +10,4 @@ Se serait parfait si on avait une prévisualisation graphique du calendrier de l
 
 ### jsMind
 
-Cette partie me semble très lourdes, même avec l'utilisation d'une libraire car les données qui seront stockés dans la base de données peuvent être expodentielle avec des cartes qui sont les enfants d'autres cartes. A vérifier avec M. Benzonana pour savoir si cette partie est important ou non.
+Cette partie me semble très lourdes, même avec l'utilisation d'une libraire car les données qui seront stockés dans la base de données peuvent être expodentielle avec des cartes qui sont les enfants d'autres cartes. A vérifier avec M. Benzonana pour savoir si cette partie est importante ou non.
