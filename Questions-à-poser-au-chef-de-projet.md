@@ -4,4 +4,4 @@
 
 La création de mindmap semble être une partie qui nous prendrai beaucoup de temps à développer. De même pour la création d'un chat de groupe intégré dans le site.
 
-L'importation d'un planning avec l'ajout d'activité extra pour pouvoir créer un algorithme proposant un horaire d'études avec en plus la création d'exercice et le fait de pouvoir s'y exercer semble déjà un bon début.
+L'importation d'un planning avec l'ajout d'activité extra pour pouvoir créer un algorithme proposant un horaire d'études avec en plus la création d'exercice, le fait de pouvoir s'y exercer et avoir une prévisualisation graphique de l'évolution des connaissances dans le temps me semble déjà un bon début.
