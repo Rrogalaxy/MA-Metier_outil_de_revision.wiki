@@ -1,1 +1,3 @@
-Welcome to the MA-Metier_outil_de_revision wiki!
+Ricardo :
+* Creation/amélioration du MCD
+* Implementation de la connexion de la DB en javascript
