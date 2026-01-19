@@ -1,3 +1,3 @@
 Ricardo :
 * Creation/amélioration du MCD
-* Implementation de la connexion de la DB en javascript
+* Implementation de la connexion de la DB en PHP avec une API en Laravel
